@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# Virtual environment
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Proprietary PHPP workbooks (large Excel files)
+Data/*.xlsx
+Data/*.zip
+
+# Keep the Data directory but not its contents
+!Data/.gitkeep
+
+# Test artifacts
+*.log
+
+# Records output (generated round-trip artifacts)
+records/
+
+# Packaged source
+src.zip
+
+# Older handoff docs (superseded by HANDOFF.md)
+Handoff - PHPP_Tool_Claude.md
+
+# Context / working notes (some have leading spaces in dirname)
+Context/
+\ Context/
+2026-06-16 - Eric - PHX/
+Saleh AI Assistance/
+\ Saleh\ AI\ Assistance/
+
+# Claude
+.claude/
+
+# Pytest
+.pytest_cache/
+
+# Misc
+report2.txt
+results2.json
